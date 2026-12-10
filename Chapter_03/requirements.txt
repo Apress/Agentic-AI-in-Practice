@@ -1,0 +1,12 @@
+chromadb
+datasets
+docx2txt
+langchain
+langchain-community
+langchain-core
+langchain-openai
+pydantic
+pypdf
+ragas
+rank-bm25
+sentence-transformers

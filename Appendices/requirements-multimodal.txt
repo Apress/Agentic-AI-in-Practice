@@ -1,0 +1,5 @@
+playwright>=1.50
+pymupdf>=1.25
+pillow>=10.0
+langchain-openai>=1.8,<2
+langchain-anthropic>=1.7,<2

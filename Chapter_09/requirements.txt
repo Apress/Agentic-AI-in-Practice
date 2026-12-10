@@ -1,0 +1,6 @@
+datasets
+dspy
+langchain-core
+langchain-openai
+peft
+trl

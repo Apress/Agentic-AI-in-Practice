@@ -1,0 +1,4 @@
+dowhy==0.14
+causal-learn>=0.1.4
+networkx>=3.0
+pandas>=2.2

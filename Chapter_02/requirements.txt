@@ -1,0 +1,11 @@
+RestrictedPython
+duckduckgo-search
+fastapi
+langchain
+langchain-anthropic
+langchain-community
+langchain-core
+langchain-openai
+pydantic
+redis
+tenacity

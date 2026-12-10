@@ -1,0 +1,6 @@
+langchain-community
+langchain-core
+langchain-openai
+langgraph
+langgraph-checkpoint-postgres
+pydantic

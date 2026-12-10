@@ -1,0 +1,9 @@
+async-lru
+httpx
+langchain-core
+langchain-mcp-adapters
+langchain-openai
+langgraph
+mcp
+pydantic
+pytest
