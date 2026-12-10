@@ -1,0 +1,6 @@
+arq
+fastapi
+langchain-anthropic
+numpy
+pydantic
+scikit-learn

@@ -1,0 +1,9 @@
+causal-learn
+dowhy
+langchain-openai
+langgraph
+mcp
+networkx
+pandas
+pydantic
+scikit-learn

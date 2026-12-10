@@ -1,0 +1,9 @@
+autogen-agentchat
+autogen-ext[openai]
+crewai
+crewai-tools
+langchain-anthropic
+langchain-community
+langchain-openai
+langgraph
+pydantic

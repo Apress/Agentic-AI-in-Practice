@@ -1,0 +1,12 @@
+causal-learn
+httpx
+langchain-anthropic
+langchain-core
+langchain-openai
+langgraph
+numpy
+pandas
+pydantic
+rapidfuzz
+scikit-learn
+tenacity
